@@ -1,8 +1,7 @@
 # 이정환 | 백엔드 개발자
 
-**프로덕트의 품질을 책임지고 팀의 개발 환경을 함께 고민합니다.**
-
-사용자가 겪는 불편부터 팀과 함께 살핍니다. 기능은 작게 나눠 만들고 서비스는 처음부터 끝까지 써 봅니다.
+**사용자의 문제를 설계에 담아내고,**<br>
+**서비스의 신뢰성과 팀의 개발 생산성을 함께 높입니다.**
 
 [**포트폴리오 보기**](https://ljh8450.github.io/) / [PDF 다운로드](https://ljh8450.github.io/LeeJunghwan-Portfolio.pdf) / [기술 블로그](https://miniberry-coding.tistory.com/) / [이메일](mailto:dev.miniberry@gmail.com)
 
